@@ -1,0 +1,44 @@
+Task 1
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+Source node is A. Visit A. Move to C.  Go to B. A and C are already visited.
+-> E -> G -> F. Back to G. No unvisited adjacent vertices.
+Back to E. Back to B. Back to C. -> D.
+
+DFS traversal order: A C B E G F D
+
+Task 2
+
+Source node is A. Visit A. Move to its neighbours.
+ -> C -> B -> D.
+Visit C. C's adjacent vertices are already visited.
+Visit B. A and C are already added.
+-> E -> G.
+Visit E. G is already added.
+-> F.
+
+BFS traversal order: A C B D E G F
+
+
+
+Task4
+
+Start: Edinburgh
+The neighboring cities are Stirling (50), Glasgow (70), and Perth (100)
+
+The nearest city is Stirling, 50.
+From Stirling, Perth can be reached with a total distance of 90 (50 + 40),
+which is shorter than the direct route from Edinburgh to Perth (100).
+
+Visit Perth. From Perth, Dundee can be reached with an additional distance of 60,
+giving a total distance of 150.
+
+Therefore, the shortest path:
+Edinburgh -> Stirling -> Perth -> Dundee
+Total: 150
